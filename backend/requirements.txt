@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+tensorflow
+numpy
+google-generativeai
+python-dotenv
+google-cloud-texttospeech
+speechrecognition
+pyaudio 
